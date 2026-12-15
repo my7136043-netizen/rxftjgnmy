@@ -4,57 +4,674 @@
 
 <head>
 
-    <meta charset="UTF-8">
+<meta charset="UTF-8">
 
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <meta name="description" content="Сайт с CSS-анимациями">
+<link rel="stylesheet" href="style2.css">
 
-    <title>Мир анимации</title>
+<title>Music Studio</title>
 
-    <link rel="stylesheet" href="style.css">
 
 </head>
 
 <body>
 
-    <header class="header">
+<!-- ШАПКА САЙТА -->
 
-        <h1>Мир анимации</h1>
+<header>
 
-        <p>Изучаем возможности CSS</p>
+    <a href="#" class="logo" onclick="showPage('home'); return false;">
 
-    </header>
+        MUSIC<span>STUDIO.</span>
 
-    <main class="container">
+    </a>
 
-        <section class="card">
+    <!-- МЕНЮ -->
 
-            <h2>CSS Transitions</h2>
+    <nav>
 
-            <p>Наведите курсор на кнопку, чтобы увидеть эффект.</p>
+        <button class="active" onclick="showPage('home', this)">Главная</button>
 
-            <button class="btn">Нажми меня</button>
+        <button onclick="showPage('about', this)">О нас</button>
 
-        </section>
+        <button onclick="showPage('music', this)">Музыка</button>
 
-        <section class="card">
+        <button onclick="showPage('gallery', this)">Галерея</button>
 
-            <h2>CSS Keyframes</h2>
+        <button onclick="showPage('contact', this)">Контакты</button>
 
-            <p>Посмотрите на анимированный элемент.</p>
+    </nav>
 
-            <div class="square"></div>
+    <button class="theme-button" onclick="changeColor()">
 
-        </section>
+        Сменить цвет
 
-    </main>
+    </button>
 
-    <footer>
+</header>
 
-        <p>Практическая работа по CSS</p>
+<main>
 
-    </footer>
+<!-- СТРАНИЦА 1: ГЛАВНАЯ -->
+
+<section class="page active" id="home">
+
+    <div class="hero">
+
+        <div class="hero-text">
+
+            <p class="eyebrow">ТВОЁ МУЗЫКАЛЬНОЕ ПРОСТРАНСТВО</p>
+
+            <h1>
+
+                Почувствуй<br>
+
+                <span>ритм музыки.</span>
+
+            </h1>
+
+            <p>
+
+                Музыка — это больше, чем просто звуки.
+
+                Это эмоции, вдохновение и целый мир,
+
+                который можно открыть для себя.
+
+            </p>
+
+            <button class="main-button" onclick="showPage('music')">
+
+                Слушать музыку →
+
+            </button>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+
+                src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=1000"
+
+                alt="Музыкальная студия"
+
+            >
+
+        </div>
+
+    </div>
+
+    <h2>Открой для себя Music Studio</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Музыка</h3>
+
+            <p>Открой новые жанры и послушай композиции.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Инструменты</h3>
+
+            <p>Познакомься с музыкальными инструментами.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Творчество</h3>
+
+            <p>Найди вдохновение в мире искусства.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- СТРАНИЦА 2: О НАС -->
+
+<section class="page" id="about">
+
+    <p class="eyebrow">НАША ИСТОРИЯ</p>
+
+    <h1 class="page-title">
+
+        О музыкальной <span>студии.</span>
+
+    </h1>
+
+    <p class="subtitle">
+
+        Место, где музыка встречается с творчеством.
+
+    </p>
+
+    <div class="about-content">
+
+        <div>
+
+            <h2>Музыка объединяет людей</h2>
+
+            <p>
+
+                Music Studio — это творческое пространство,
+
+                посвящённое музыке и искусству.
+
+            </p>
+
+            <p>
+
+                Наша цель — познакомить людей с музыкальными
+
+                инструментами, разными жанрами и направлениями.
+
+            </p>
+
+            <p>
+
+                Музыка помогает выражать эмоции,
+
+                развивать воображение и находить вдохновение.
+
+            </p>
+
+            <button class="main-button" onclick="showPage('gallery')">
+
+                Перейти в галерею →
+
+            </button>
+
+        </div>
+
+        <img
+
+            src="https://images.unsplash.com/photo-1524368535928-5b5e00ddc76b?w=1000"
+
+            alt="Музыкальное выступление"
+
+        >
+
+    </div>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Вдохновение</h3>
+
+            <p>Музыка помогает находить новые идеи.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Развитие</h3>
+
+            <p>Игра на инструментах развивает навыки.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Эмоции</h3>
+
+            <p>Музыка помогает передавать чувства.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- СТРАНИЦА 3: МУЗЫКА -->
+
+<section class="page" id="music">
+
+    <p class="eyebrow">MUSIC COLLECTION</p>
+
+    <h1 class="page-title">
+
+        Почувствуй <span>звучание.</span>
+
+    </h1>
+
+    <p class="subtitle">
+
+        Выбирай настроение и наслаждайся музыкой.
+
+    </p>
+
+    <div class="music-box">
+
+        <h2>Твоя музыкальная пауза</h2>
+
+        <p>Нажми на воспроизведение.</p>
+
+        <audio controls>
+
+            <source src="media/music.mp3" type="audio/mpeg">
+
+            Ваш браузер не поддерживает аудио.
+
+        </audio>
+
+        <p>Добавь файл music.mp3 в папку media.</p>
+
+    </div>
+
+    <h2>Музыкальные направления</h2>
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h3>Rock</h3>
+
+            <p>Энергия, гитарные рифы и яркое звучание.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Pop</h3>
+
+            <p>Мелодии, которые легко запоминаются.</p>
+
+        </div>
+
+        <div class="card">
+
+            <h3>Classical</h3>
+
+            <p>Классические произведения и оркестровое звучание.</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- СТРАНИЦА 4: ГАЛЕРЕЯ -->
+
+<section class="page" id="gallery">
+
+    <p class="eyebrow">VISUAL COLLECTION</p>
+
+    <h1 class="page-title">
+
+        Музыка в <span>кадрах.</span>
+
+    </h1>
+
+    <p class="subtitle">
+
+        Фотографии музыкальных инструментов и творчества.
+
+    </p>
+
+    <div class="gallery">
+
+        <figure>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1510915361894-db8b60106cb1?w=900"
+
+                alt="Гитара"
+
+            >
+
+            <figcaption>Гитара</figcaption>
+
+        </figure>
+
+        <figure>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1520523839897-bd0b52f945a0?w=900"
+
+                alt="Пианино"
+
+            >
+
+            <figcaption>Пианино</figcaption>
+
+        </figure>
+
+        <figure>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=900"
+
+                alt="Наушники"
+
+            >
+
+            <figcaption>Наушники</figcaption>
+
+        </figure>
+
+        <figure>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?w=900"
+
+                alt="Студия звукозаписи"
+
+            >
+
+            <figcaption>Студия звукозаписи</figcaption>
+
+        </figure>
+
+        <figure>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=900"
+
+                alt="Концерт"
+
+            >
+
+            <figcaption>Концерт</figcaption>
+
+        </figure>
+
+        <figure>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=900"
+
+                alt="Музыкальное оборудование"
+
+            >
+
+            <figcaption>Музыкальное оборудование</figcaption>
+
+        </figure>
+
+    </div>
+
+</section>
+
+<!-- СТРАНИЦА 5: КОНТАКТЫ -->
+
+<section class="page" id="contact">
+
+    <p class="eyebrow">GET IN TOUCH</p>
+
+    <h1 class="page-title">
+
+        Давай <span>общаться.</span>
+
+    </h1>
+
+    <p class="subtitle">
+
+        Оставь сообщение, если хочешь связаться с нами.
+
+    </p>
+
+    <div class="contact-layout">
+
+        <div>
+
+            <h2>Мы открыты для общения</h2>
+
+            <p>
+
+                Спасибо за интерес к Music Studio!
+
+                Заполни форму, чтобы оставить сообщение.
+
+            </p>
+
+            <img
+
+                src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?w=900"
+
+                alt="Музыкальное выступление"
+
+            >
+
+        </div>
+
+        <form id="contactForm">
+
+            <label for="name">Имя</label>
+
+            <input
+
+                type="text"
+
+                id="name"
+
+                placeholder="Твоё имя"
+
+                required
+
+            >
+
+            <label for="email">Email</label>
+
+            <input
+
+                type="email"
+
+                id="email"
+
+                placeholder="example@mail.com"
+
+                required
+
+            >
+
+            <label for="subject">Тема сообщения</label>
+
+            <select id="subject" required>
+
+                <option value="">Выбери тему</option>
+
+                <option>Вопрос</option>
+
+                <option>Предложение</option>
+
+                <option>Сотрудничество</option>
+
+            </select>
+
+            <label for="message">Сообщение</label>
+
+            <textarea
+
+                id="message"
+
+                placeholder="Напиши сообщение..."
+
+                required
+
+            ></textarea>
+
+            <button type="submit" class="main-button">
+
+                Отправить сообщение →
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>MUSIC STUDIO © 2026</p>
+
+    <p>Музыка — это язык души.</p>
+
+</footer>
+
+<script>
+
+/* ПЕРЕКЛЮЧЕНИЕ СТРАНИЦ */
+
+function showPage(pageId, clickedButton) {
+
+    // Скрываем все страницы
+
+    const pages = document.querySelectorAll(".page");
+
+    pages.forEach(function(page) {
+
+        page.classList.remove("active");
+
+    });
+
+    // Показываем выбранную страницу
+
+    document.getElementById(pageId).classList.add("active");
+
+    // Убираем выделение у кнопок
+
+    const buttons = document.querySelectorAll("nav button");
+
+    buttons.forEach(function(button) {
+
+        button.classList.remove("active");
+
+    });
+
+    // Выделяем нажатую кнопку
+
+    if (clickedButton) {
+
+        clickedButton.classList.add("active");
+
+    } else {
+
+        buttons.forEach(function(button) {
+
+            if (button.getAttribute("onclick").includes(pageId)) {
+
+                button.classList.add("active");
+
+            }
+
+        });
+
+    }
+
+    // Возвращаем страницу к началу
+
+    window.scrollTo(0, 0);
+
+}
+
+/* СМЕНА ЦВЕТОВ */
+
+const themes = [
+
+    {
+
+        main: "#16865d",
+
+        light: "#b9e8d0"
+
+    },
+
+    {
+
+        main: "#3b82f6",
+
+        light: "#bfdbfe"
+
+    },
+
+    {
+
+        main: "#a855f7",
+
+        light: "#e9d5ff"
+
+    },
+
+    {
+
+        main: "#d97706",
+
+        light: "#fde68a"
+
+    }
+
+];
+
+let currentTheme = Number(
+
+    localStorage.getItem("musicTheme") || 0
+
+);
+
+function applyTheme(index) {
+
+    const theme = themes[index];
+
+    document.documentElement.style.setProperty(
+
+        "--main", theme.main
+
+    );
+
+    document.documentElement.style.setProperty(
+
+        "--light", theme.light
+
+    );
+
+    localStorage.setItem("musicTheme", index);
+
+}
+
+function changeColor() {
+
+    currentTheme = (currentTheme + 1) % themes.length;
+
+    applyTheme(currentTheme);
+
+}
+
+applyTheme(currentTheme);
+
+/* РАБОТА ФОРМЫ */
+
+const form = document.getElementById("contactForm");
+
+form.addEventListener("submit", function(event) {
+
+    event.preventDefault();
+
+    alert("Спасибо! Ваше сообщение принято.");
+
+    form.reset();
+
+});
+
+</script>
 
 </body>
 
